@@ -1,0 +1,101 @@
+.contact {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.contact img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: block;
+  margin: 0 auto;
+}
+
+.contact h2 {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #111985;
+}
+
+.contact form input,
+.contact form textarea {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  color: #222;
+  margin-bottom: 12px;
+  padding: 16px 20px;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.3s ease-in-out;
+}
+
+.contact form input:focus,
+.contact form textarea:focus {
+  outline: none;
+  border-color: #082d93;
+  box-shadow: 0 0 0 3px rgba(138, 0, 255, 0.1);
+}
+
+.contact form .px-1 {
+  padding-left: 5px !important;
+  padding-right: 5px !important;
+}
+
+.contact form button {
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #031e60, #051a4e);
+  padding: 14px 40px;
+  font-size: 17px;
+  margin-top: 15px;
+  border-radius: 12px;
+  border: none;
+  transition: 0.3s ease-in-out;
+}
+
+.contact form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(138, 0, 255, 0.2);
+}
+
+.success {
+  color: green;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.danger {
+  color: red;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 991px) {
+  .contact {
+    text-align: center;
+  }
+  .contact img {
+    margin-bottom: 30px;
+    max-width: 400px;
+  }
+  .contact h2 {
+    font-size: 35px;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact {
+    padding: 60px 0;
+  }
+  .contact h2 {
+    font-size: 30px;
+  }
+  .contact form button {
+    width: 100%;
+  }
+}

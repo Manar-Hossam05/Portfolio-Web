@@ -1,0 +1,117 @@
+.banner {
+  padding: 160px 0 100px 0;
+  
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhMwg3GWdGcBH1GA2QbzyQdMy_7srnrfkjuQ&s");
+  
+  background-size: cover;        
+  background-position: center;    
+  background-repeat: no-repeat;  
+  background-attachment: scroll;  
+
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  
+  border-top-right-radius: 80px;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 255, 255, 0.2); 
+  z-index: 1;
+}
+
+.banner .container {
+  position: relative;
+  z-index: 2;
+  padding-left: 5%; 
+}
+
+.banner .tagline {
+  display: inline-block;
+  background: rgba(30, 41, 59, 0.1); 
+  padding: 8px 20px;
+  border-radius: 100px;
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #1e293b;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.banner h1 {
+  font-size: 55px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  color: #1e293b;
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+.banner h1 .wrap {
+  color: #1f5d7e; 
+}
+
+.banner p {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 30px;
+  max-width: 550px;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+.banner button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #1e293b; 
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.banner button:hover {
+  color: #0ea5e9;
+  transform: translateX(5px);
+}
+
+.banner button i {
+  margin-left: 10px;
+  font-size: 22px; 
+}
+
+.banner img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 30px;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.1));
+}
+
+@media (max-width: 768px) {
+  .banner {
+    text-align: center;
+    padding-top: 120px;
+  }
+  .banner .container {
+    padding-left: 0;
+  }
+  .banner h1 {
+    font-size: 36px;
+  }
+  .banner p {
+    margin: auto;
+    font-size: 16px;
+  }
+  .banner button {
+    justify-content: center;
+    margin-top: 20px;
+  }
+}

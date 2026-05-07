@@ -1,0 +1,71 @@
+.project {
+  padding: 90px 0;
+  background: linear-gradient(180deg, #f8f9ff 0%, #ffffff 100%);
+}
+
+.project h2 {
+  font-size: 42px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #2d2e83;
+}
+
+.project p {
+  text-align: center;
+  color: #6b6b6b;
+  margin-bottom: 50px;
+  font-size: 16px;
+}
+
+.project .row {
+  row-gap: 30px;
+}
+
+.proj-imgbx {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  height: 280px;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.proj-txtx {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: #fff;
+  opacity: 0;
+  transition: 0.4s ease;
+  z-index: 2;
+  width: 100%;
+}
+
+.proj-imgbx:hover .proj-txtx {
+  bottom: 40%;
+  opacity: 1;
+}
+
+.proj-txtx h4 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.proj-txtx span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .proj-imgbx {
+    height: 220px;
+  }
+
+  .project h2 {
+    font-size: 32px;
+  }
+}

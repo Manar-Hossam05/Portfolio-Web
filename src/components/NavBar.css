@@ -1,0 +1,76 @@
+.navbar {
+    background: transparent ; 
+    box-shadow: none ;        
+    position: fixed ;     
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000 ;          
+    padding: 20px 0 ;
+}
+
+/* logo image */
+.navbar img:first-of-type {
+    width: 40px ;    
+    height: 40px ;   
+    border-radius: 50% ;        
+    object-fit: cover ;         
+    margin-right: 10px ;        
+    border: 2px solid rgba(255, 255, 255, 0.3) ;
+    display: inline-block ; 
+}
+.navbar .container {
+    display: flex ;
+    align-items: center ;
+    flex-wrap: nowrap ; 
+}
+
+/* logo text */
+.navbar-brand {
+    color: #334155 ;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center; 
+}
+
+/* nav links */
+.nav-link{
+    color: #334155 ;
+    margin: 0 12px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #38bdf8 ;
+}
+
+/* social icons */
+.logo-icon img {
+    width: 30px ;
+    height: 30px ;
+    margin: 0 5px;
+}
+
+.logo-icon a img:hover{
+    transform: translateY(-4px);
+}
+
+/* button */
+.btn-outline-secondary{
+    margin-left: 18px;
+    border: 2px solid rgb(238, 232, 232) ;
+    color: rgb(13, 10, 10) ;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline-secondary:hover{
+    background: #38bdf8 ;
+    border-color: #38bdf8 ;
+    color: white ;
+}
